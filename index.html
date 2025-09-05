@@ -1,0 +1,297 @@
+<!DOCTYPE html> <html lang="th"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, Initial-scale=1.0"> <title>กิตตินันท์ฟาร์ม - ฟาร์มไก่คุณภาพ</title> <script src="https://cdn.tailwindcss.com"></script> <style> @import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap'); body { ตระกูลแบบอักษร: 'Sarabun', sans-serif; } .hero-bg { พื้นหลัง: การไล่ระดับสีเชิงเส้น (135deg, #f59e0b 0%, #d97706 50%, #92400e 100%); } .card-hover { transition: transform 0.3s ease, box-shadow 0.3s ease; } .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); } </style> </head> <body class="bg-green-50"> <!-- Navigation --> <nav class="bg-white shadow-lg sticky top-0 z-50"> <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"> <div class="flex justify-between items-center h-16"> <div class="flex items-center"> <div class="text-2xl mr-3">🐔</div> <h1 class="text-xl font-bold text-green-800">กิตตินันท์ฟาร์ม</h1> </div> <div class="hidden md:flex space-x-8"> <a href="#home" class="text-green-700 hover:text-green-900 font-medium transition-colors">หน้าแรก</a> <a href="#about" class="text-green-700 hover:text-green-900 font-medium transition-colors">เกี่ยวกับเรา</a> <a href="#products" class="text-green-700 hover:text-green-900 font-medium transition-colors">สินค้า</a> <a href="#contact" class="text-green-700 hover:text-green-900 font-medium transition-colors">ติดต่อ</a> </div> <button id="mobile-menu-btn" class="md:hidden text-green-700"> <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path> </svg> </button> </div> </div> <!-- Mobile Menu --> <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="block px-3 py-2 text-green-700 hover:bg-green-50 rounded-md">หน้าแรก</a>
+                <a href="#about" class="block px-3 py-2 text-green-700 hover:bg-green-50 rounded-md">เกี่ยวกับเรา</a>
+                <a href="#products" class="block px-3 py-2 text-green-700 hover:bg-green-50 rounded-md">สินค้า</a>
+                <a href="#contact" class="block px-3 py-2 text-green-700 hover:bg-green-50 rounded-md">ติดต่อ</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="text-6xl mb-6">🐔🥚</div>
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">กิตตินันท์ฟาร์ม</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">ฟาร์มไก่คุณภาพสูง ผลิตไข่สดใหม่ทุกวัน เลี้ยงด้วยความใส่ใจและมาตรฐานสากล</p>
+            <button onclick="scrollToSection('products')" class="bg-white text-orange-600 px-8 py-4 rounded-full text-lg font-semibold hover:bg-gray-100 transition-colors shadow-lg">
+                ดูสินค้าของเรา
+            </button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-green-800 mb-4">เกี่ยวกับกิตตินันท์ฟาร์ม</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">เราเป็นฟาร์มไก่ที่มีประสบการณ์กว่า 15 ปี ในการเลี้ยงไก่และผลิตไข่คุณภาพสูง</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center card-hover bg-green-50 p-8 rounded-xl">
+                    <div class="text-4xl mb-4">🌱</div>
+                    <h3 class="text-xl font-semibold text-green-800 mb-3">เลี้ยงแบบธรรมชาติ</h3>
+                    <p class="text-gray-600">ไก่ของเราเลี้ยงในสภาพแวดล้อมที่เป็นธรรมชาติ ได้อาหารคุณภาพและการดูแลที่ดี</p>
+                </div>
+                
+                <div class="text-center card-hover bg-blue-50 p-8 rounded-xl">
+                    <div class="text-4xl mb-4">🏆</div>
+                    <h3 class="text-xl font-semibold text-blue-800 mb-3">มาตรฐานสูง</h3>
+                    <p class="text-gray-600">ผ่านการรับรองมาตรฐาน GAP และมีระบบควบคุมคุณภาพที่เข้มงวด</p>
+                </div>
+                
+                <div class="text-center card-hover bg-orange-50 p-8 rounded-xl">
+                    <div class="text-4xl mb-4">🚚</div>
+                    <h3 class="text-xl font-semibold text-orange-800 mb-3">จัดส่งสด</h3>
+                    <p class="text-gray-600">ไข่สดใหม่จากฟาร์มถึงมือคุณภายใน 24 ชั่วโมง รับประกันความสดใหม่</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-20 bg-green-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-green-800 mb-4">สินค้าของเรา</h2>
+                <p class="text-lg text-gray-600">ไข่สดใหม่คุณภาพสูงจากฟาร์มของเรา</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Product 1 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <div class="bg-gradient-to-br from-yellow-400 to-orange-500 h-48 flex items-center justify-center">
+                        <div class="text-6xl">🥚</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">ไข่ไก่สดใหม่ (แผง 30 ฟอง)</h3>
+                        <p class="text-gray-600 mb-4">ไข่ไก่สดใหม่ขนาดใหญ่ เก็บจากฟาร์มทุกเช้า</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-green-600">120 บาท</span>
+                            <button onclick="addToCart('ไข่ไก่สดใหม่', 120)" class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition-colors">
+                                สั่งซื้อ
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <div class="bg-gradient-to-br from-amber-400 to-yellow-600 h-48 flex items-center justify-center">
+                        <div class="text-6xl">🥚</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">ไข่ไก่อินทรีย์ (แผง 30 ฟอง)</h3>
+                        <p class="text-gray-600 mb-4">ไข่จากไก่ที่เลี้ยงแบบอินทรีย์ 100%</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-green-600">180 บาท</span>
+                            <button onclick="addToCart('ไข่ไก่อินทรีย์', 180)" class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition-colors">
+                                สั่งซื้อ
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <div class="bg-gradient-to-br from-orange-400 to-red-500 h-48 flex items-center justify-center">
+                        <div class="text-6xl">🐔</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">ไก่สด (1 ตัว)</h3>
+                        <p class="text-gray-600 mb-4">ไก่สดจากฟาร์ม น้ำหนัก 1.5-2 กิโลกรัม</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-green-600">250 บาท</span>
+                            <button onclick="addToCart('ไก่สด', 250)" class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition-colors">
+                                สั่งซื้อ
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Section -->
+    <div id="cart-section" class="hidden fixed inset-0 bg-black bg-opacity-50 z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-xl max-w-md w-full p-6">
+            <div class="flex justify-between items-center mb-4">
+                <h3 class="text-xl font-semibold">ตะกร้าสินค้า</h3>
+                <button onclick="closeCart()" class="text-gray-500 hover:text-gray-700">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+            <div id="cart-items" class="space-y-3 mb-4">
+                <!-- Cart items will be added here -->
+            </div>
+            <div class="border-t pt-4">
+                <div class="flex justify-between items-center mb-4">
+                    <span class="font-semibold">รวมทั้งหมด:</span>
+                    <span id="cart-total" class="text-xl font-bold text-green-600">0 บาท</span>
+                </div>
+                <button onclick="checkout()" class="w-full bg-green-600 text-white py-3 rounded-lg hover:bg-green-700 transition-colors">
+                    สั่งซื้อสินค้า
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-green-800 mb-4">ติดต่อเรา</h2>
+                <p class="text-lg text-gray-600">พร้อมให้บริการและตอบคำถามทุกเรื่อง</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-6">ข้อมูลติดต่อ</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <div class="text-2xl mr-4">📍</div>
+                            <div>
+                                <p class="font-medium">ที่อยู่</p>
+                                <p class="text-gray-600">123 หมู่ 5 ตำบลบางพลี อำเภอบางพลี จังหวัดสมุทรปราการ 10540</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="text-2xl mr-4">📞</div>
+                            <div>
+                                <p class="font-medium">โทรศัพท์</p>
+                                <p class="text-gray-600">02-123-4567, 089-123-4567</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="text-2xl mr-4">📧</div>
+                            <div>
+                                <p class="font-medium">อีเมล</p>
+                                <p class="text-gray-600">info@kittinantfarm.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="text-2xl mr-4">🕒</div>
+                            <div>
+                                <p class="font-medium">เวลาทำการ</p>
+                                <p class="text-gray-600">จันทร์-เสาร์ 6:00-18:00 น.</p> </div> </div> </div> </div> <div> <h3 class="text-xl font-semibold text-gray-800 mb-6"> ส่งข้อความถึงเรา</h3> <form class="space-y-4" onsubmit="submitContact(event)"> <div> <label class="block text-sm font-medium text-gray-700 mb-2">ชื่อ-นามสกุล</label> <input type="text" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent"> </div> <div> <label class="block text-sm font-medium text-gray-700 mb-2">เบอร์โทรศัพท์</label> <input type="tel" required class="w-full px-4 py-3 border ขอบ-เทา-300 มน-lg โฟกัส:ring-2 โฟกัส:ring-green-500 โฟกัส:border-transparent"> </div> <div> <label class="block text-sm font-medium text-gray-700 mb-2">ข้อความ</label> <textarea rows="4" required class="w-full px-4 py-3 border border-gray-300 rounded-lg โฟกัส:ring-2 โฟกัส:ring-green-500 โฟกัส:border-transparent"></textarea> </div> <button type="submit" class="w-full bg-green-600 text-white py-3 rounded-lg hover:bg-green-700 transition-colors"> ส่งข้อความ </button> </form> </div> </div> </div> </section> <!-- ส่วนท้าย --> <footer class="bg-green-800 text-white py-12"> <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"> <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <div class="text-2xl mr-3">🐔</div>
+                        <h3 class="text-xl font-bold">กิตตินันท์ฟาร์ม</h3>
+                    </div>
+                    <p class="text-green-200">ฟาร์มไก่คุณภาพสูง ผลิตไข่สดใหม่ทุกวัน</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">เมนูหลัก</h4>
+                    <ul class="space-y-2 text-green-200">
+                        <li><a href="#home" class="hover:text-white transition-colors">หน้าแรก</a></li>
+                        <li><a href="#about" class="hover:text-white transition-colors">เกี่ยวกับเรา</a></li>
+                        <li><a href="#products" class="hover:text-white transition-colors">สินค้า</a></li>
+                        <li><a href="#contact" class="hover:text-white transition-colors">ติดต่อ</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">ติดตามเรา</h4>
+                    <div class="flex space-x-4">
+                        <button class="text-2xl hover:scale-110 transition-transform">📘</button>
+                        <button class="text-2xl hover:scale-110 transition-transform">📷</button>
+                        <button class="text-2xl hover:scale-110 transition-transform">📱</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-green-700 mt-8 pt-8 text-center text-green-200">
+                <p>© 2024 กิตตินันท์ฟาร์ม สงวนลิขสิทธิ์</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Button -->
+    <button id="cart-btn" onclick="openCart()" class="fixed bottom-6 right-6 bg-green-600 text-white p-4 rounded-full shadow-lg hover:bg-green-700 transition-colors z-40">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4m0 0L7 13m0 0l-2.5 5M7 13l2.5 5m6-5v6a2 2 0 11-4 0v-6m4 0V9a2 2 0 10-4 0v4.01"></path> </svg> <span id="cart-count" class="absolute -top-2 -right-2 bg-red-500 text-white text-xs rounded-full w-6 h-6 flex items-center justify-center">0</span> </button> <script> // สลับเมนูบนมือถือ document.getElementById('mobile-menu-btn').addEventListener('click', function() { const menu = document.getElementById('mobile-menu'); menu.classList.toggle('hidden'); }); // ฟังก์ชันการเลื่อนแบบราบรื่น scrollToSection(sectionId) { document.getElementById(sectionId).scrollIntoView({ behavior: 'smooth' }); } // ฟังก์ชันรถเข็น let cart = []; let cartTotal = 0; function addToCart(productName, price) { const existingItem = cart.find(item => item.name === productName); if (existingItem) { existingItem.quantity += 1; } else { cart.push({ name: productName, price: price, quantity: 1 }); } updateCartDisplay(); showNotification(` เพิ่ม ${productName} ลงในตะกร้าแล้ว!`); } function updateCartDisplay() { const cartItems = document.getElementById('cart-items'); const cartCount = document.getElementById('cart-count'); const cartTotalElement = document.getElementById('cart-total'); cartItems.innerHTML = ''; cartTotal = 0; let totalItems = 0; cart.forEach((item, index) => { const itemTotal = item.price * item.quantity; cartTotal += itemTotal; totalItems += item.quantity; const itemElement = document.createElement('div'); itemElement.className = 'flex justify-between items-center bg-gray-50 p-3 rounded-lg'; itemElement.innerHTML = ` <div> <p class="font-medium">${item.name}</p> <p class="text-sm text-gray-600">${item.price} บาท x ${item.quantity}</p> </div> <div class="flex items-center space-x-2"> <button onclick="changeQuantity(${index}, -1)" class="bg-gray-200 text-gray-700 w-8 h-8 rounded-full hover:bg-gray-300">-</button> <span class="w-8 text-center">${item.quantity}</span> <button onclick="changeQuantity(${index}, 1)" class="bg-gray-200 text-gray-700 w-8 h-8 rounded-full โฮเวอร์:bg-gray-300">+</button>
+                        <button onclick="removeFromCart(${index})" class="text-red-500 hover:text-red-700 ml-2">🗑️</button>
+                    </div>
+                `;
+                cartItems.appendChild(itemElement);
+            });
+
+            cartCount.textContent = totalItems;
+            cartTotalElement.textContent = `${cartTotal} บาท`;
+
+            if (cart.length === 0) {
+                cartItems.innerHTML = '<p class="text-gray-500 text-center py-4">ตะกร้าว่าง</p>';
+            }
+        }
+
+        function changeQuantity(index, change) {
+            cart[index].quantity += change;
+            if (cart[index].quantity <= 0) {
+                cart.splice(index, 1);
+            }
+            updateCartDisplay();
+        }
+
+        function removeFromCart(index) {
+            cart.splice(index, 1);
+            updateCartDisplay();
+        }
+
+        function openCart() {
+            document.getElementById('cart-section').classList.remove('hidden');
+        }
+
+        function closeCart() {
+            document.getElementById('cart-section').classList.add('hidden');
+        }
+
+        function checkout() {
+            if (cart.length === 0) {
+                alert('ตะกร้าสินค้าว่าง กรุณาเลือกสินค้าก่อน');
+                return;
+            }
+            
+            let orderSummary = 'สรุปคำสั่งซื้อ:\n\n';
+            cart.forEach(item => {
+                orderSummary += `${item.name} x ${item.quantity} = ${item.price * item.quantity} บาท\n`;
+            });
+            orderSummary += `\nรวมทั้งหมด: ${cartTotal} บาท`;
+            
+            alert(orderSummary + '\n\nขอบคุณสำหรับคำสั่งซื้อ! เราจะติดต่อกลับเพื่อยืนยันคำสั่งซื้อ');
+            
+            cart = [];
+            updateCartDisplay();
+            closeCart();
+        }
+
+        function submitContact(event) {
+            event.preventDefault();
+            alert('ขอบคุณสำหรับข้อความ! เราจะติดต่อกลับโดยเร็วที่สุด');
+            event.target.reset();
+        }
+
+        function showNotification(message) {
+            const notification = document.createElement('div');
+            notification.className = 'fixed top-20 right-6 bg-green-600 text-white px-6 py-3 rounded-lg shadow-lg z-50 transform translate-x-full transition-transform';
+            notification.textContent = message;
+            
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.classList.remove('translate-x-full');
+            }, 100);
+            
+            setTimeout(() => {
+                notification.classList.add('translate-x-full');
+                setTimeout(() => {
+                    document.body.removeChild(notification);
+                }, 300);
+            },3000); } // เลื่อนแบบราบรื่นสำหรับลิงก์การนำทาง document.querySelectorAll('a[href^="#"]').forEach(anchor => { anchor.addEventListener('click', function (e) { e.preventDefault(); const target = document.querySelector(this.getAttribute('href')); if (target) { target.scrollIntoView({ behavior: 'smooth', block: 'start' }); } // ปิดเมนูบนมือถือหากเปิด document.getElementById('mobile-menu').classList.add('hidden'); }); }); </script> <script>(ฟังก์ชัน(){ฟังก์ชัน c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('สคริปต์');d.innerHTML="window.__CF$cv$params={r:'97a3fbaa81f2893b',t:'MTc1NzA1NzAyNi4wMDAwMDA='};var a=document.createElement('สคริปต์');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('กำลังโหลด'!==document.readyState)c();อื่น ถ้า (window.addEventListener)document.addEventListener('DOMContentLoaded',c); อื่น ๆ {var e=document.onreadystatechange||ฟังก์ชัน(){};document.onreadystatechange=ฟังก์ชัน(b){e(b);'กำลังโหลด'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body> </html>js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||ฟังก์ชัน(){};document.onreadystatechange=ฟังก์ชัน(b){e(b);'กำลังโหลด'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body> </html>js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||ฟังก์ชัน(){};document.onreadystatechange=ฟังก์ชัน(b){e(b);'กำลังโหลด'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body> </html>
